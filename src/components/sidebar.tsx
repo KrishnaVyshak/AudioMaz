@@ -22,9 +22,9 @@ export function Sidebar({ page, onNavigate }: { page: Page; onNavigate: (p: Page
     <aside className="relative flex w-56 shrink-0 flex-col overflow-hidden bg-sidebar text-sidebar-foreground">
       <LoopPattern rings={6} className="absolute -top-44 -right-44 size-96 text-white/[0.05]" />
 
-      <div className="relative flex items-center gap-2.5 px-5 pt-6 pb-8">
-        <img src={logo} alt="" aria-hidden="true" className="size-8" />
-        <span className="text-[0.9375rem] font-semibold tracking-tight text-white">AudioMaz</span>
+      <div data-tauri-drag-region className="relative flex select-none items-center gap-2.5 px-5 pt-6 pb-8">
+        <img src={logo} alt="" aria-hidden="true" draggable={false} className="pointer-events-none size-8" />
+        <span className="pointer-events-none text-[0.9375rem] font-semibold tracking-tight text-white">AudioMaz</span>
       </div>
 
       <nav aria-label="Main" className="relative flex flex-col gap-0.5 px-3">
