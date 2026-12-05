@@ -6,11 +6,11 @@
 
 Play one audio source on several devices at the same time.
 
-[![Latest release](https://img.shields.io/github/v/release/OWNER/audiomaz?label=release&style=flat-square)](https://github.com/OWNER/audiomaz/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/OWNER/audiomaz/total?style=flat-square)](https://github.com/OWNER/audiomaz/releases)
-[![Stars](https://img.shields.io/github/stars/OWNER/audiomaz?style=flat-square)](https://github.com/OWNER/audiomaz/stargazers)
-[![Open issues](https://img.shields.io/github/issues/OWNER/audiomaz?style=flat-square)](https://github.com/OWNER/audiomaz/issues)
-[![Last commit](https://img.shields.io/github/last-commit/OWNER/audiomaz?style=flat-square)](https://github.com/OWNER/audiomaz/commits)
+[![Latest release](https://img.shields.io/github/v/release/KrishnaVyshak/audiomaz?label=release&style=flat-square)](https://github.com/KrishnaVyshak/audiomaz/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/KrishnaVyshak/audiomaz/total?style=flat-square)](https://github.com/KrishnaVyshak/audiomaz/releases)
+[![Stars](https://img.shields.io/github/stars/KrishnaVyshak/audiomaz?style=flat-square)](https://github.com/KrishnaVyshak/audiomaz/stargazers)
+[![Open issues](https://img.shields.io/github/issues/KrishnaVyshak/audiomaz?style=flat-square)](https://github.com/KrishnaVyshak/audiomaz/issues)
+[![Last commit](https://img.shields.io/github/last-commit/KrishnaVyshak/audiomaz?style=flat-square)](https://github.com/KrishnaVyshak/audiomaz/commits)
 
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square)
 ![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
@@ -55,7 +55,7 @@ AudioMaz installs the Microsoft Edge WebView2 runtime if your computer does not 
 
 ## Installation
 
-1. Go to the [latest release page](https://github.com/OWNER/audiomaz/releases/latest).
+1. Go to the [latest release page](https://github.com/KrishnaVyshak/audiomaz/releases/latest).
 2. Find the **Assets** section at the bottom of the release.
 3. Download the file that ends with `-setup.exe`.
 4. Open the downloaded file.
@@ -125,7 +125,7 @@ Contributions are welcome. Use these steps:
 
 ## Report a problem
 
-Open an issue on the [issues page](https://github.com/OWNER/audiomaz/issues). Give this information:
+Open an issue on the [issues page](https://github.com/KrishnaVyshak/audiomaz/issues). Give this information:
 
 - Your Windows version
 - The source and the outputs that you use
